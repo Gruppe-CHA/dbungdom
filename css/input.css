@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Arial, sans-serif;
+  --font-heading: Helvetica, sans-serif;
+
+  --color-beige: #f5f0e6;
+  --color-white: #ffffff;
+  --color-lightred: #ff503c;
+  --color-green: #648164;
+
+  --radius-main: 1.5rem;
+  --radius-button: 0.3rem;
+}
