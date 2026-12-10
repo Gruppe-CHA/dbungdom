@@ -1,14 +1,122 @@
 @import "tailwindcss";
 
 @theme {
+  /* fonts */
   --font-sans: Arial, sans-serif;
   --font-heading: Helvetica, sans-serif;
 
+  /* colors */
   --color-beige: #f5f0e6;
   --color-white: #ffffff;
   --color-lightred: #ff503c;
   --color-green: #648164;
 
+  /* radius */
   --radius-main: 1.5rem;
   --radius-button: 0.3rem;
+
+  /* font size */
+
+  /* hero heading */
+  --text-hero: 2.5rem;
+  --text-hero--line-height: 1;
+  --text-hero--font-weight: 700;
+  --text-hero-lg: 4.5rem;
+  --text-hero-lg--line-height: 1;
+  --text-hero-lg--font-weight: 700;
+
+  /* section heading */
+  --text-section: 1.875rem;
+  --text-section--line-height: 1.2;
+  --text-section--font-weight: 700;
+  --text-section-lg: 3rem;
+  --text-section-lg--line-height: 1.1;
+  --text-section-lg--font-weight: 700;
+
+  /* card heading*/
+  --text-card: 1.5rem;
+  --text-card--line-height: 1.2;
+  --text-card--font-weight: 700;
+  --text-card-lg: 1.875rem;
+  --text-card-lg--line-height: 1.2;
+  --text-card-lg--font-weight: 700;
+
+  /* small card heading */
+  --text-card-sm: 1.125rem;
+  --text-card-sm--line-height: 1.3;
+  --text-card-sm--font-weight: 700;
+
+  /* body */
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+
+  /* small heading */
+  --text-small: 0.8rem;
+
+  /******************************/
+
+  /* width */
+  --container-main: 72rem;
+
+  /* spacing */
+  --spacing-page: 1rem;
+  --spacing-page-lg: 2rem;
+  --spacing-section: 4rem;
+  --spacing-section-lg: 6rem;
+  --spacing-heading: 0.75rem;
+  --spacing-content: 2rem;
+  --spacing-grid: 1rem;
+  --spacing-grid-lg: 1.5rem;
+  --spacing-card: 1.5rem;
+}
+
+@layer base {
+  /* headings */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+  }
+
+  /* h1 hero heading */
+  h1 {
+    font-size: var(--text-hero);
+    line-height: var(--text-hero--line-height);
+    font-weight: var(--text-hero--font-weight);
+
+    @variant md {
+      font-size: var(--text-hero-lg);
+    }
+  }
+
+  /* h2 section heading */
+  h2 {
+    font-size: var(--text-section);
+    line-height: var(--text-section--line-height);
+    font-weight: var(--text-section--font-weight);
+
+    @variant md {
+      font-size: var(--text-section-lg);
+      line-height: var(--text-section-lg--line-height);
+    }
+  }
+
+  /* h3 card heading */
+  h3 {
+    font-size: var(--text-card);
+    line-height: var(--text-card--line-height);
+    font-weight: var(--text-card--font-weight);
+
+    @variant md {
+      font-size: var(--text-card-lg);
+    }
+  }
+
+  /* h4 small card heading */
+  h4 {
+    font-size: var(--text-card-sm);
+    line-height: var(--text-card-sm--line-height);
+    font-weight: var(--text-card-sm--font-weight);
+  }
 }
