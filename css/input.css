@@ -34,10 +34,10 @@
   --text-section-lg--font-weight: 700;
 
   /* card heading*/
-  --text-card: 1.5rem;
+  --text-card: 1.3rem;
   --text-card--line-height: 1.2;
   --text-card--font-weight: 700;
-  --text-card-lg: 1.875rem;
+  --text-card-lg: 1.5rem;
   --text-card-lg--line-height: 1.2;
   --text-card-lg--font-weight: 700;
 
@@ -61,8 +61,8 @@
   /* spacing */
   --spacing-page: 1rem;
   --spacing-page-lg: 2rem;
-  --spacing-section: 4rem;
-  --spacing-section-lg: 6rem;
+  --spacing-section: 2.5rem;
+  --spacing-section-lg: 4rem;
   --spacing-heading: 0.75rem;
   --spacing-content: 2rem;
   --spacing-grid: 1rem;
