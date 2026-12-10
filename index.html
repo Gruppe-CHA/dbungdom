@@ -8,32 +8,85 @@
     <link rel="stylesheet" href="css/output.css">
 </head>
 
-<body class="bg-beige">
+<body>
     <header>
-
+        <nav class="py-card">
+            <ul class="flex  gap-[1.5rem] md:gap-[4rem] justify-center">
+                <li> <a
+                        href="https://www.dyrenesbeskyttelse.dk/juniormedlemskab-julegave-4?gad_source=1&gad_campaignid=24485935898&gbraid=0AAAABAKnQZYdV-BTD8p5Myr12z5Zk6wsV&gclid=CjwKCAiAleTYBhA6EiwA9YSDKVAy36lqXVVcdXypBK_fDHzpvJtPBG2Vrh5BxZnALExXCc6_IgHnGBoCAMkQAvD_BwE">DYRENES
+                        BESKYTTELS</a></li>
+                <li>
+                    <a href="index.html" aria-current="page"
+                        class="aria-[current=page]:underline aria-[current=page]:decoration-lightred aria-[current=page]:decoration-[0.2rem] aria-[current=page]:underline-offset-[0.5rem]">
+                        DYRENES BESKYTTELSE UNGDOM
+                    </a>
+                </li>
+            </ul>
+        </nav>
     </header>
 
-    <main>
-        <section class="p-4 md:p-8">
-            <div class="relative h-[95vh] overflow-hidden">
+    <main class=" bg-beige">
 
-                <img class="rounded-main absolute inset-0 size-full object-cover" src="/imgs/hero-img.webp"
-                    alt="Billede af pige og hund">
-                <div class="absolute inset-0 bg-black/25 rounded-main"></div>
+        <div class="sticky top-[-1rem] z-50 h-0 md:top-[-2rem]">
+            <nav
+                class="relative top-[2rem] mx-[2rem] grid grid-cols-2 items-center rounded-main bg-white/20 px-page py-page backdrop-blur-md md:top-[3rem] md:mx-[4rem] md:grid-cols-[1fr_auto_1fr] md:px-card">
+                <a href="index.html" class="justify-self-start">
+                    <img class="h-[2.5rem] md:h-[3.8rem]" src="icons/logo.png" alt="Dyrenes Beskyttelse Ungdom">
+                </a>
+                <ul
+                    class="hidden gap-[2rem] rounded-button bg-white p-[0.8em] text-small font-bold text-lightred md:flex">
+                    <li><a href="index.html" aria-current="page"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">UNGDOMSMEDLEMSKAB</a>
+                    </li>
+                    <li><a href="#" class="block rounded-button px-page py-heading aria-[current=page]:bg-beige"">FÆLLESSKAB OG FRIVILLIGHED</a></li>
+                </ul>
+                <div
+                    class=" justify-self-end rounded-button bg-lightred px-page py-heading font-bold uppercase
+                            text-white md:px-card">
+                            <a href="#" class="bg-lightred rounded-button text-white">STØT</a>
+        </div>
+        </nav>
+        </div>
+
+        <section class="p-page md:p-page-lg">
+            <div class="relative h-[95vhs] md:h-[80vh] overflow-hidden rounded-main">
+
+                <img class="absolute inset-0 size-full object-cover object-[95%_center] md:object-center"
+                    src="/imgs/hero-img2.webp" alt="Billede af pige sammen med hund">
+                <div class="absolute inset-0 bg-linear-to-r from-black/40 to-transparent"></div>
                 <div class="relative flex h-full flex-col justify-center p-8 md:p-12">
-                    <h1 class="font-heading font-bold text-white">Ungdomsmedlem</h1>
-                    <p class="font-sans text-white">Du behøver ikke gøre en kæmpe indsats for at gøre en stor forskel.
+
+
+                    <h1 class="text-white">Ungdomsmedlem</h1>
+                    <p class="mt-heading max-w-[28rem] text-white">Du behøver ikke gøre en kæmpe indsats for at gøre
+                        en
+                        stor
+                        forskel.
                         Som
                         ungdomsmedlem er du med
                         til at hjælpe dyr i nød
                         og skabe en bedre fremtid for dem</p>
-                    <div class="text-white">
-                        <a href="">Bliv medlem fra 16 kr./md</a>
-                        <a href="">Læs mere om medlemskabet</a>
+                    <div class="mt-content grid w-fit gap-[1rem] sm:grid-cols-2">
+                        <a class="flex items-center gap-[0.5rem] justify-center rounded-button bg-lightred px-[1.2rem] py-[0.6rem] font-bold text-white"
+                            href="">Bliv medlem fra 16
+                            kr./md
+                            <img class="size-[1rem]" src="icons/arrow2.png" alt="Pil ikon">
+                        </a>
+                        <a class="flex items-center gap-[0.5rem] justify-center rounded-button border-2 border-white px-[1.2rem] py-[0.6rem]  font-bold text-white"
+                            href="">Læs
+                            mere om
+                            medlemskabet
+                            <img class="size-[1rem]" src="icons/arrow2.png" alt="Pil ikon"></a>
                     </div>
                 </div>
             </div>
         </section>
+        <section>
+            <img src="/imgs/hero-img.webp" alt="">
+            <img src="/imgs/hero-img.webp" alt="">
+
+        </section>
+
     </main>
 
     <script src="js/main.js" defer></script>
