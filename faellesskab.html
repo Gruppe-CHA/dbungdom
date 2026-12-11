@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fællesskab og frivillighed</title>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="py-card">
+            <ul class="flex gap-[1.5rem] md:gap-[4rem] justify-center">
+                <li>
+                    <a href="https://www.dyrenesbeskyttelse.dk/">
+                        DYRENES BESKYTTELSE
+                    </a>
+                </li>
+                <li>
+                    <a href="index.html" aria-current="true"
+                        class="underline decoration-lightred decoration-[0.2rem] underline-offset-[0.5rem]">
+                        DYRENES BESKYTTELSE UNGDOM
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="bg-beige">
+        <div class="sticky top-[-1rem] z-50 h-0 md:top-[-2rem]">
+            <nav
+                class="relative top-[2rem] mx-[2rem] grid grid-cols-2 items-center rounded-main bg-white/20 px-page py-page backdrop-blur-md md:top-[3rem] md:mx-[4rem] md:grid-cols-[1fr_auto_1fr] md:px-card">
+
+                <a href="index.html" class="justify-self-start">
+                    <img class="h-[2.5rem] md:h-[3.8rem]" src="icons/logo.png" alt="Dyrenes Beskyttelse Ungdom">
+                </a>
+
+                <ul
+                    class="hidden gap-[2rem] rounded-button bg-white p-[0.8em] text-small font-bold text-lightred md:flex">
+
+                    <li>
+                        <a href="index.html"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">
+                            UNGDOMSMEDLEMSKAB
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="faellesskab.html" aria-current="page"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">
+                            FÆLLESSKAB OG FRIVILLIGHED
+                        </a>
+                    </li>
+
+                </ul>
+
+                <div
+                    class="justify-self-end rounded-button bg-lightred px-page py-heading font-bold uppercase text-white md:px-card">
+                    <a href="#" class="text-white">STØT</a>
+                </div>
+
+            </nav>
+        </div>
+        <h1>DB-Ungdomsfællesskabet</h1>
+
+        <section class="px-section pt-[8rem] pb-[2rem] md:px-section-lg md:pt-[12rem] md:pb-[3rem]">
+
+            <div class="grid gap-[1rem] md:grid-cols-2">
+
+                <!-- Overskrift, tekst og knap -->
+
+                <div class="flex flex-col justify-center py-[2rem]">
+
+                    <h1 class="text-lightred">
+                        Sammen for dyrene
+                    </h1>
+
+                    <p class="mt-heading max-w-[28rem] md:max-w-[36rem]">
+                        Bliv en del af et univers, hvor unge kan engagere
+                        sig i dyrevelfærd, møde andre med samme interesse
+                        og finde deres egen måde at bidrage på.
+                    </p>
+
+                    <div class="mt-content">
+
+                        <a href="#faellesskab"
+                            class="flex w-fit items-center gap-[0.5rem] justify-center rounded-button bg-lightred px-[1.2rem] py-[0.6rem] font-bold text-white">
+
+                            Udforsk dine muligheder
+
+                            <img class="size-[1rem]" src="icons/arrow2.png" alt="">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Hero-billede - kun desktop -->
+
+                <div class="hidden md:block">
+
+                    <img class="w-full aspect-[4/3] object-cover rounded-main" src="imgs/hero-faellesskab.webp"
+                        alt="Frivillig med en hund">
+
+                </div>
+
+                <!-- Find dit fællesskab -->
+
+                <div class="bg-green rounded-main">
+
+                    <div class="p-card">
+
+                        <h3 class="text-white">
+                            Find dit fællesskab
+                        </h3>
+
+                        <p class="text-white max-w-[30rem] pt-[0.5rem]">
+                            Mød andre unge, der brænder lige så meget
+                            for dyrevelfærd som dig.
+                        </p>
+
+                        <div class="pt-[1.5rem]">
+
+                            <a href="#faellesskab"
+                                class="text-white italic font-bold items-center flex w-fit gap-[0.5rem]">
+
+                                Oplev fællesskabet her
+
+                                <img class="size-[1rem]" src="icons/arrow2.png" alt="">
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Bliv frivillig -->
+
+                <div class="bg-lightred rounded-main">
+
+                    <div class="p-card">
+
+                        <h3 class="text-white">
+                            Bliv frivillig
+                        </h3>
+
+                        <p class="text-white max-w-[30rem] pt-[0.5rem]">
+                            Din tid kan gøre en forskel for dyr i nød.
+                            De har brug for dig.
+                        </p>
+
+                        <div class="pt-[1.5rem]">
+
+                            <a href="#frivillig"
+                                class="text-white italic font-bold items-center flex w-fit gap-[0.5rem]">
+
+                                Hør mere her
+
+                                <img class="size-[1rem]" src="icons/arrow2.png" alt="">
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="faellesskab" class="px-section py-[2rem] md:px-section-lg md:py-[3rem] scroll-mt-[10rem]">
+
+            <div class="grid gap-[2rem] md:grid-cols-2 md:gap-[3rem] items-center">
+
+                <!-- Tekst -->
+
+                <div class="order-2 md:order-1">
+
+                    <p class="text-small text-lightred">
+                        FÆLLESSKAB
+                    </p>
+
+                    <h2>
+                        Bliv en del af
+                        <span class="italic text-lightred">
+                            fællesskabet
+                        </span>
+                    </h2>
+
+                    <div class="mt-heading max-w-[36rem]">
+
+                        <p>
+                            Hos Dyrenes Beskyttelse kan du møde andre unge,
+                            der deler din kærlighed til dyr og dit ønske
+                            om at gøre en forskel.
+                        </p>
+
+                        <p class="mt-content">
+                            Gennem sociale arrangementer, spændende
+                            aktiviteter og fælles oplevelser kan du skabe
+                            nye relationer og blive klogere på dyr og
+                            dyrevelfærd.
+                        </p>
+
+                        <p class="mt-content">
+                            Uanset hvordan du ønsker at engagere dig,
+                            er der plads til dig. Sammen skaber vi et
+                            stærkt fællesskab og en bedre fremtid
+                            for dyrene.
+                        </p>
+
+                    </div>
+
+                    <div class="pt-[1.5rem]">
+
+                        <a href="#" class="text-lightred italic font-bold items-center flex w-fit gap-[0.5rem]">
+
+                            Bliv en del af fællesskabet
+
+                            <img class="size-[1rem]" src="icons/arrow-red.png" alt="">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Billede -->
+
+                <div class="order-1 md:order-2">
+
+                    <img class="w-full aspect-[5/3] md:aspect-square object-cover rounded-main"
+                        src="imgs/faellesskab.webp" alt="Unge samlet i et fællesskab">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="frivillig" class="px-section py-[2rem] md:px-section-lg md:py-[3rem] scroll-mt-[10rem]">
+
+            <div class="grid gap-[2rem] md:grid-cols-2 md:gap-[3rem] items-center">
+
+                <!-- Billede -->
+
+                <div class="order-2 md:order-1">
+
+                    <img class="w-full aspect-square md:aspect-[4/5] object-cover rounded-main"
+                        src="imgs/frivillige.webp" alt="To frivillige går tur med hunde">
+
+                </div>
+
+                <!-- Tekst -->
+
+                <div class="order-1 md:order-2">
+
+                    <p class="text-small text-lightred">
+                        FRIVILLIG
+                    </p>
+
+                    <h2>
+                        Din tid kan gøre en
+                        <span class="italic text-lightred">
+                            forskel
+                        </span>
+                    </h2>
+
+                    <div class="mt-heading max-w-[36rem]">
+
+                        <p>
+                            Som frivillig hos Dyrenes Beskyttelse kan du
+                            gøre en konkret forskel for dyr i nød.
+                            Der er mange måder at hjælpe på, og du kan
+                            vælge det, der passer til dig og din hverdag.
+                        </p>
+
+                        <p class="mt-content">
+                            Du kan fx hjælpe med at passe dyrene på et
+                            af vores dyreinternater, flaske moderløse
+                            killinger op som plejefamilie, rykke ud som
+                            dyreredder eller besøge skoler og fortælle
+                            børn om dyr og natur.
+                        </p>
+
+                        <p class="mt-content">
+                            Uanset hvad du vælger, bliver du en del af
+                            et fællesskab af frivillige over hele landet,
+                            som arbejder for, at alle dyr har det godt.
+                        </p>
+
+                    </div>
+
+                    <div class="pt-[1.5rem]">
+
+                        <a href="#" class="text-lightred italic font-bold items-center flex w-fit gap-[0.5rem]">
+
+                            Bliv frivillig
+
+                            <img class="size-[1rem]" src="icons/arrow-red.png" alt="">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Citat fra frivillig -->
+
+        <section class="px-section py-[2rem] md:px-section-lg md:py-[3rem]">
+
+            <blockquote class="mx-auto max-w-[40rem] text-center">
+
+                <span class="block text-lightred text-[5rem] md:text-[7rem] font-bold leading-none" aria-hidden="true">
+                    ❞
+                </span>
+
+                <p class="text-lightred italic text-[1.2rem] md:text-[1.5rem]">
+
+                    Dyr har ikke deres egen stemme, og derfor betyder
+                    det meget for mig at kunne gøre en forskel.
+                    Som frivillig føler jeg, at selv min lille indsats
+                    kan være med til at give dyrene et bedre liv.
+
+                </p>
+
+                <p class="mt-content italic text-small">
+
+                    - Emma, 23 år, frivillig på et dyreinternat
+
+                </p>
+
+            </blockquote>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section class="px-section py-[2rem] md:px-section-lg md:py-[3rem]">
+
+            <!-- Overskrift -->
+
+            <div class="pb-[1.5rem]">
+
+                <p class="text-small text-lightred">
+                    OFTE STILLEDE SPØRGSMÅL
+                </p>
+
+                <h2>Mangler du svar?</h2>
+
+            </div>
+
+            <div class="grid gap-[1rem] md:grid-cols-2 md:gap-[2rem] items-start">
+
+                <!-- FAQ spørgsmål -->
+
+                <div class="order-2 md:order-1">
+
+                    <div class="grid gap-[1rem]">
+
+                        <!-- Spørgsmål 1 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Hvem kan blive ungdomsmedlem?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                Ungdomsmedlemskabet henvender sig til
+                                unge mellem 18 og 28 år.
+                            </p>
+
+                        </details>
+
+                        <!-- Spørgsmål 2 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Hvad koster et ungdomsmedlemskab?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                Du kan blive ungdomsmedlem fra 16 kr.
+                                om måneden.
+                            </p>
+
+                        </details>
+
+                        <!-- Spørgsmål 3 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Hvad går mine penge til?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                Dit medlemskab støtter arbejdet med
+                                at hjælpe dyr i nød og forbedre
+                                dyrevelfærden.
+                            </p>
+
+                        </details>
+
+                        <!-- Spørgsmål 4 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Hvad får jeg som ungdomsmedlem?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                Som ungdomsmedlem får du adgang til
+                                medlemsfordele og mulighed for at blive
+                                en del af et fællesskab med andre unge.
+                            </p>
+
+                        </details>
+
+                        <!-- Spørgsmål 5 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Er der binding på mit medlemskab?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                <!-- Indsæt medlemsbetingelser -->
+                            </p>
+
+                        </details>
+
+                        <!-- Spørgsmål 6 -->
+
+                        <details class="group bg-white rounded-button p-card">
+
+                            <summary class="flex justify-between items-center gap-[1rem] cursor-pointer list-none">
+
+                                Hvordan opsiger jeg mit medlemskab?
+
+                                <span class="text-lightred group-open:hidden">+</span>
+                                <span class="text-lightred hidden group-open:block">−</span>
+
+                            </summary>
+
+                            <p class="pt-[1rem]">
+                                <!-- Indsæt information om opsigelse -->
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                    <!-- Kontakttekst -->
+
+                    <p class="mt-content">
+
+                        Mangler du stadig svar på dit spørgsmål?
+                        Så kontakt os på
+
+                        <a class="text-lightred underline" href="mailto:ungdom@dyrenesbeskyttelse.dk">
+                            ungdom@dyrenesbeskyttelse.dk
+                        </a>
+
+                        og vi vil gøre alt hvad vi kan for at svare på det.
+
+                    </p>
+
+                </div>
+
+                <!-- FAQ billede -->
+
+                <div class="order-1 md:order-2">
+
+                    <img class="w-full aspect-[5/4] object-cover rounded-main" src="imgs/faq.webp"
+                        alt="Frivillig der kæler med en hund">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="p-page md:p-page-lg">
+
+            <div class="bg-green rounded-main p-card md:p-[3rem] text-white">
+
+                <div class="grid grid-cols-2 gap-[2rem] md:grid-cols-4 md:gap-[3rem]">
+
+                    <!-- Logo -->
+
+                    <div class="col-span-2 md:col-span-1">
+
+                        <a href="index.html">
+
+                            <img class="w-[12rem]" src="icons/logo-white.png" alt="Dyrenes Beskyttelse Ungdom">
+
+                        </a>
+
+                    </div>
+
+                    <!-- Udforsk -->
+
+                    <div>
+
+                        <h3>Udforsk</h3>
+
+                        <ul class="mt-heading grid gap-[0.5rem] text-small">
+
+                            <li>
+                                <a href="index.html">
+                                    Ungdomsmedlemskab
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="faellesskab.html">
+                                    Fællesskab og frivillighed
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">Medlemsfordele</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.dyrenesbeskyttelse.dk/">
+                                    Om Dyrenes Beskyttelse
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Kontakt -->
+
+                    <div>
+
+                        <h3>Kontakt</h3>
+
+                        <ul class="mt-heading grid gap-[0.5rem] text-small">
+
+                            <li>
+                                <a href="tel:+4533287025">
+                                    +45 33 28 70 25
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="break-all" href="mailto:ungdom@dyrenesbeskyttelse.dk">
+                                    ungdom@dyrenesbeskyttelse.dk
+                                </a>
+                            </li>
+
+                            <li>
+                                Buddingevej 308
+                            </li>
+
+                            <li>
+                                2860 Søborg
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Sociale medier -->
+
+                    <div>
+
+                        <h3>Følg med</h3>
+
+                        <p class="mt-heading text-small">
+                            Kom tættere på dyrene og vores fællesskab
+                        </p>
+
+                        <div class="flex gap-[0.5rem] mt-heading">
+
+                            <a href="#" aria-label="Instagram">
+                                <img class="size-[1.5rem]" src="icons/instagram.png" alt="">
+                            </a>
+
+                            <a href="#" aria-label="Facebook">
+                                <img class="size-[1.5rem]" src="icons/facebook.png" alt="">
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn">
+                                <img class="size-[1.5rem]" src="icons/linkedin.png" alt="">
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Copyright -->
+
+                <div class="border-t border-white mt-[2rem] pt-[1rem]">
+
+                    <p class="text-small">
+                        © 2026 Dyrenes Beskyttelse
+                    </p>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </main>
+</body>
+
+</html>
