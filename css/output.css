@@ -262,13 +262,14 @@
   .aspect-\[4\/3\] {
     aspect-ratio: 4/3;
   }
+  .aspect-\[4\/5\] {
+    aspect-ratio: 4/5;
+  }
   .aspect-\[5\/3\] {
     aspect-ratio: 5/3;
   }
   .aspect-\[5\/4\] {
     aspect-ratio: 5/4;
-  .aspect-\[4\/5\] {
-    aspect-ratio: 4/5;
   }
   .aspect-\[12\/5\] {
     aspect-ratio: 12/5;
@@ -312,6 +313,12 @@
   .w-full {
     width: 100%;
   }
+  .max-w-\[15rem\] {
+    max-width: 15rem;
+  }
+  .max-w-\[20rem\] {
+    max-width: 20rem;
+  }
   .max-w-\[22rem\] {
     max-width: 22rem;
   }
@@ -338,9 +345,6 @@
   }
   .list-none {
     list-style-type: none;
-  }
-  .cursor-pointer {
-    cursor: pointer;
   }
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -401,14 +405,6 @@
   .border-\[0\.2rem\] {
     border-style: var(--tw-border-style);
     border-width: 0.2rem;
-  }
-  .border-\[0\.3rem\] {
-    border-style: var(--tw-border-style);
-    border-width: 0.3rem;
-  }
-  .border-\[0\.4rem\] {
-    border-style: var(--tw-border-style);
-    border-width: 0.4rem;
   }
   .border-t {
     border-top-style: var(--tw-border-style);
@@ -515,6 +511,9 @@
   .py-\[2rem\] {
     padding-block: 2rem;
   }
+  .py-card {
+    padding-block: var(--spacing-card);
+  }
   .py-heading {
     padding-block: var(--spacing-heading);
   }
@@ -532,6 +531,7 @@
   }
   .pt-\[8rem\] {
     padding-top: 8rem;
+  }
   .pb-\[0\.2rem\] {
     padding-bottom: 0.2rem;
   }
@@ -549,6 +549,7 @@
   }
   .text-center {
     text-align: center;
+  }
   .text-card-sm {
     font-size: var(--text-card-sm);
     line-height: var(--tw-leading, var(--text-card-sm--line-height));
@@ -559,13 +560,14 @@
     line-height: var(--tw-leading, var(--text-section-sm--line-height));
     font-weight: var(--tw-font-weight, var(--text-section-sm--font-weight));
   }
+  .text-\[0\.8rem\] {
+    font-size: 0.8rem;
+  }
   .text-\[1\.2rem\] {
     font-size: 1.2rem;
   }
   .text-\[5rem\] {
     font-size: 5rem;
-  .text-\[0\.8rem\] {
-    font-size: 0.8rem;
   }
   .text-small {
     font-size: var(--text-small);
@@ -580,6 +582,7 @@
   }
   .break-all {
     word-break: break-all;
+  }
   .text-lightgrey {
     color: var(--color-lightgrey);
   }
@@ -606,6 +609,7 @@
   }
   .underline-offset-\[0\.5rem\] {
     text-underline-offset: 0.5rem;
+  }
   .accent-lightred {
     accent-color: var(--color-lightred);
   }
@@ -619,6 +623,7 @@
   }
   :is(:where(.group):is([open], :popover-open, :open) .group-open\:hidden) {
     display: none;
+  }
   .has-checked\:border-lightred:has(:checked) {
     border-color: var(--color-lightred);
   }
@@ -679,16 +684,53 @@
     .md\:aspect-\[4\/5\] {
       aspect-ratio: 4/5;
     }
-    .md\:aspect-square {
-      aspect-ratio: 1 / 1;
     .md\:aspect-auto {
       aspect-ratio: auto;
+    }
+    .md\:aspect-square {
+      aspect-ratio: 1 / 1;
     }
     .md\:h-\[3\.8rem\] {
       height: 3.8rem;
     }
+    .md\:h-\[20vh\] {
+      height: 20vh;
+    }
+    .md\:h-\[30vh\] {
+      height: 30vh;
+    }
+    .md\:h-\[38vh\] {
+      height: 38vh;
+    }
+    .md\:h-\[39vh\] {
+      height: 39vh;
+    }
+    .md\:h-\[40vh\] {
+      height: 40vh;
+    }
+    .md\:h-\[41vh\] {
+      height: 41vh;
+    }
+    .md\:h-\[50vh\] {
+      height: 50vh;
+    }
+    .md\:h-\[70vh\] {
+      height: 70vh;
+    }
     .md\:h-\[80vh\] {
       height: 80vh;
+    }
+    .md\:h-\[100vh\] {
+      height: 100vh;
+    }
+    .md\:h-\[340vh\] {
+      height: 340vh;
+    }
+    .md\:max-w-\[25rem\] {
+      max-width: 25rem;
+    }
+    .md\:max-w-\[30rem\] {
+      max-width: 30rem;
     }
     .md\:max-w-\[34rem\] {
       max-width: 34rem;
@@ -741,8 +783,14 @@
     .md\:py-\[3rem\] {
       padding-block: 3rem;
     }
+    .md\:pt-\[8rem\] {
+      padding-top: 8rem;
+    }
     .md\:pt-\[12rem\] {
       padding-top: 12rem;
+    }
+    .md\:pb-\[2rem\] {
+      padding-bottom: 2rem;
     }
     .md\:pb-\[3rem\] {
       padding-bottom: 3rem;
@@ -757,6 +805,9 @@
     }
     .md\:text-\[7rem\] {
       font-size: 7rem;
+    }
+    .md\:text-\[clamp\(2\.5rem\,4vw\,4rem\)\] {
+      font-size: clamp(2.5rem, 4vw, 4rem);
     }
   }
 }
