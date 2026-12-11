@@ -17,6 +17,8 @@
     --color-beige: #f5f0e6;
     --color-lightred: #ff503c;
     --color-green: #648164;
+    --color-lightgrey: #5d5d5d;
+    --color-darkbeige: #dfd0bb;
     --radius-main: 1.5rem;
     --radius-button: 0.3rem;
     --text-hero: 2.5rem;
@@ -245,6 +247,9 @@
   .hidden {
     display: none;
   }
+  .aspect-\[4\/5\] {
+    aspect-ratio: 4/5;
+  }
   .aspect-\[12\/5\] {
     aspect-ratio: 12/5;
   }
@@ -285,6 +290,9 @@
   }
   .max-w-\[30rem\] {
     max-width: 30rem;
+  }
+  .cursor-pointer {
+    cursor: pointer;
   }
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -332,20 +340,27 @@
     border-top-left-radius: var(--radius-main);
     border-top-right-radius: var(--radius-main);
   }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
-  }
   .border-2 {
     border-style: var(--tw-border-style);
     border-width: 2px;
   }
-  .border-\[1rem\] {
+  .border-\[0\.2rem\] {
     border-style: var(--tw-border-style);
-    border-width: 1rem;
+    border-width: 0.2rem;
+  }
+  .border-\[0\.3rem\] {
+    border-style: var(--tw-border-style);
+    border-width: 0.3rem;
+  }
+  .border-\[0\.4rem\] {
+    border-style: var(--tw-border-style);
+    border-width: 0.4rem;
   }
   .border-beige {
     border-color: var(--color-beige);
+  }
+  .border-darkbeige {
+    border-color: var(--color-darkbeige);
   }
   .border-white {
     border-color: var(--color-white);
@@ -412,6 +427,9 @@
   .p-\[0\.8em\] {
     padding: 0.8em;
   }
+  .p-\[1rem\] {
+    padding: 1rem;
+  }
   .p-card {
     padding: var(--spacing-card);
   }
@@ -433,11 +451,11 @@
   .py-\[0\.6rem\] {
     padding-block: 0.6rem;
   }
+  .py-\[0\.8rem\] {
+    padding-block: 0.8rem;
+  }
   .py-\[2rem\] {
     padding-block: 2rem;
-  }
-  .py-card {
-    padding-block: var(--spacing-card);
   }
   .py-heading {
     padding-block: var(--spacing-heading);
@@ -451,16 +469,30 @@
   .pt-\[1\.5rem\] {
     padding-top: 1.5rem;
   }
+  .pb-\[0\.2rem\] {
+    padding-bottom: 0.2rem;
+  }
+  .pb-\[0\.8rem\] {
+    padding-bottom: 0.8rem;
+  }
   .pb-\[1\.5rem\] {
     padding-bottom: 1.5rem;
   }
   .pb-\[1rem\] {
     padding-bottom: 1rem;
   }
+  .text-card-sm {
+    font-size: var(--text-card-sm);
+    line-height: var(--tw-leading, var(--text-card-sm--line-height));
+    font-weight: var(--tw-font-weight, var(--text-card-sm--font-weight));
+  }
   .text-section-sm {
     font-size: var(--text-section-sm);
     line-height: var(--tw-leading, var(--text-section-sm--line-height));
     font-weight: var(--tw-font-weight, var(--text-section-sm--font-weight));
+  }
+  .text-\[0\.8rem\] {
+    font-size: 0.8rem;
   }
   .text-small {
     font-size: var(--text-small);
@@ -468,6 +500,9 @@
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
+  }
+  .text-lightgrey {
+    color: var(--color-lightgrey);
   }
   .text-lightred {
     color: var(--color-lightred);
@@ -481,10 +516,22 @@
   .italic {
     font-style: italic;
   }
+  .accent-lightred {
+    accent-color: var(--color-lightred);
+  }
   .backdrop-blur-md {
     --tw-backdrop-blur: blur(var(--blur-md));
     -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
     backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+  }
+  .has-checked\:border-lightred:has(:checked) {
+    border-color: var(--color-lightred);
+  }
+  .has-checked\:bg-lightred\/10:has(:checked) {
+    background-color: color-mix(in srgb, #ff503c 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-lightred) 10%, transparent);
+    }
   }
   .aria-\[current\=page\]\:bg-beige[aria-current="page"] {
     background-color: var(--color-beige);
@@ -521,6 +568,9 @@
     }
     .md\:flex {
       display: flex;
+    }
+    .md\:aspect-auto {
+      aspect-ratio: auto;
     }
     .md\:h-\[3\.8rem\] {
       height: 3.8rem;
