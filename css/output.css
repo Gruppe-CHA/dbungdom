@@ -223,11 +223,23 @@
   .z-50 {
     z-index: 50;
   }
+  .order-1 {
+    order: 1;
+  }
+  .order-2 {
+    order: 2;
+  }
+  .col-span-2 {
+    grid-column: span 2 / span 2;
+  }
   .mx-\[2rem\] {
     margin-inline: 2rem;
   }
   .mx-auto {
     margin-inline: auto;
+  }
+  .mt-\[2rem\] {
+    margin-top: 2rem;
   }
   .mt-content {
     margin-top: var(--spacing-content);
@@ -247,11 +259,26 @@
   .hidden {
     display: none;
   }
+  .aspect-\[4\/3\] {
+    aspect-ratio: 4/3;
+  }
+  .aspect-\[5\/3\] {
+    aspect-ratio: 5/3;
+  }
+  .aspect-\[5\/4\] {
+    aspect-ratio: 5/4;
   .aspect-\[4\/5\] {
     aspect-ratio: 4/5;
   }
   .aspect-\[12\/5\] {
     aspect-ratio: 12/5;
+  }
+  .aspect-square {
+    aspect-ratio: 1 / 1;
+  }
+  .size-\[1\.5rem\] {
+    width: 1.5rem;
+    height: 1.5rem;
   }
   .size-\[1rem\] {
     width: 1rem;
@@ -276,8 +303,14 @@
   .min-h-\[24rem\] {
     min-height: 24rem;
   }
+  .w-\[12rem\] {
+    width: 12rem;
+  }
   .w-fit {
     width: fit-content;
+  }
+  .w-full {
+    width: 100%;
   }
   .max-w-\[22rem\] {
     max-width: 22rem;
@@ -291,6 +324,21 @@
   .max-w-\[30rem\] {
     max-width: 30rem;
   }
+  .max-w-\[36rem\] {
+    max-width: 36rem;
+  }
+  .max-w-\[40rem\] {
+    max-width: 40rem;
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .scroll-mt-\[10rem\] {
+    scroll-margin-top: 10rem;
+  }
+  .list-none {
+    list-style-type: none;
+  }
   .cursor-pointer {
     cursor: pointer;
   }
@@ -302,6 +350,12 @@
   }
   .items-center {
     align-items: center;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
   }
   .justify-center {
     justify-content: center;
@@ -355,6 +409,10 @@
   .border-\[0\.4rem\] {
     border-style: var(--tw-border-style);
     border-width: 0.4rem;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
   }
   .border-beige {
     border-color: var(--color-beige);
@@ -469,6 +527,11 @@
   .pt-\[1\.5rem\] {
     padding-top: 1.5rem;
   }
+  .pt-\[1rem\] {
+    padding-top: 1rem;
+  }
+  .pt-\[8rem\] {
+    padding-top: 8rem;
   .pb-\[0\.2rem\] {
     padding-bottom: 0.2rem;
   }
@@ -481,6 +544,11 @@
   .pb-\[1rem\] {
     padding-bottom: 1rem;
   }
+  .pb-\[2rem\] {
+    padding-bottom: 2rem;
+  }
+  .text-center {
+    text-align: center;
   .text-card-sm {
     font-size: var(--text-card-sm);
     line-height: var(--tw-leading, var(--text-card-sm--line-height));
@@ -491,16 +559,27 @@
     line-height: var(--tw-leading, var(--text-section-sm--line-height));
     font-weight: var(--tw-font-weight, var(--text-section-sm--font-weight));
   }
+  .text-\[1\.2rem\] {
+    font-size: 1.2rem;
+  }
+  .text-\[5rem\] {
+    font-size: 5rem;
   .text-\[0\.8rem\] {
     font-size: 0.8rem;
   }
   .text-small {
     font-size: var(--text-small);
   }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
+  .break-all {
+    word-break: break-all;
   .text-lightgrey {
     color: var(--color-lightgrey);
   }
@@ -516,6 +595,17 @@
   .italic {
     font-style: italic;
   }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .decoration-lightred {
+    text-decoration-color: var(--color-lightred);
+  }
+  .decoration-\[0\.2rem\] {
+    text-decoration-thickness: 0.2rem;
+  }
+  .underline-offset-\[0\.5rem\] {
+    text-underline-offset: 0.5rem;
   .accent-lightred {
     accent-color: var(--color-lightred);
   }
@@ -524,6 +614,11 @@
     -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
     backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
   }
+  :is(:where(.group):is([open], :popover-open, :open) .group-open\:block) {
+    display: block;
+  }
+  :is(:where(.group):is([open], :popover-open, :open) .group-open\:hidden) {
+    display: none;
   .has-checked\:border-lightred:has(:checked) {
     border-color: var(--color-lightred);
   }
@@ -560,15 +655,32 @@
     .md\:top-\[3rem\] {
       top: 3rem;
     }
+    .md\:order-1 {
+      order: 1;
+    }
+    .md\:order-2 {
+      order: 2;
+    }
+    .md\:col-span-1 {
+      grid-column: span 1 / span 1;
+    }
     .md\:row-span-2 {
       grid-row: span 2 / span 2;
     }
     .md\:mx-\[4rem\] {
       margin-inline: 4rem;
     }
+    .md\:block {
+      display: block;
+    }
     .md\:flex {
       display: flex;
     }
+    .md\:aspect-\[4\/5\] {
+      aspect-ratio: 4/5;
+    }
+    .md\:aspect-square {
+      aspect-ratio: 1 / 1;
     .md\:aspect-auto {
       aspect-ratio: auto;
     }
@@ -614,6 +726,9 @@
     .md\:p-12 {
       padding: calc(var(--spacing) * 12);
     }
+    .md\:p-\[3rem\] {
+      padding: 3rem;
+    }
     .md\:p-page-lg {
       padding: var(--spacing-page-lg);
     }
@@ -626,10 +741,22 @@
     .md\:py-\[3rem\] {
       padding-block: 3rem;
     }
+    .md\:pt-\[12rem\] {
+      padding-top: 12rem;
+    }
+    .md\:pb-\[3rem\] {
+      padding-bottom: 3rem;
+    }
     .md\:text-section-sm-lg {
       font-size: var(--text-section-sm-lg);
       line-height: var(--tw-leading, var(--text-section-sm-lg--line-height));
       font-weight: var(--tw-font-weight, var(--text-section-sm-lg--font-weight));
+    }
+    .md\:text-\[1\.5rem\] {
+      font-size: 1.5rem;
+    }
+    .md\:text-\[7rem\] {
+      font-size: 7rem;
     }
   }
 }
@@ -715,6 +842,10 @@
   inherits: false;
   initial-value: 100%;
 }
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
@@ -768,6 +899,7 @@
       --tw-gradient-from-position: 0%;
       --tw-gradient-via-position: 50%;
       --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-backdrop-blur: initial;
       --tw-backdrop-brightness: initial;
