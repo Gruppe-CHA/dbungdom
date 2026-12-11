@@ -10,8 +10,8 @@
 
 <body>
     <header>
-        <nav class="py-card">
-            <ul class="flex  gap-[1.5rem] md:gap-[4rem] justify-center">
+        <nav class="py-[0.8rem]">
+            <ul class="flex gap-[1.5rem] md:gap-[4rem] justify-center">
                 <li> <a
                         href="https://www.dyrenesbeskyttelse.dk/juniormedlemskab-julegave-4?gad_source=1&gad_campaignid=24485935898&gbraid=0AAAABAKnQZYdV-BTD8p5Myr12z5Zk6wsV&gclid=CjwKCAiAleTYBhA6EiwA9YSDKVAy36lqXVVcdXypBK_fDHzpvJtPBG2Vrh5BxZnALExXCc6_IgHnGBoCAMkQAvD_BwE">DYRENES
                         BESKYTTELS</a></li>
@@ -38,7 +38,8 @@
                     <li><a href="index.html" aria-current="page"
                             class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">UNGDOMSMEDLEMSKAB</a>
                     </li>
-                    <li><a href="#" class="block rounded-button px-page py-heading aria-[current=page]:bg-beige"">FÆLLESSKAB OG FRIVILLIGHED</a></li>
+                    <li><a href="faellesskab.html"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige"">FÆLLESSKAB OG FRIVILLIGHED</a></li>
                 </ul>
                 <div
                     class=" justify-self-end rounded-button bg-lightred px-page py-heading font-bold uppercase
@@ -202,7 +203,8 @@
         <section class="px-section py-[2rem] md:px-section-lg md:py-[3rem]">
             <div class="grid gap-[1rem] md:grid-cols-2">
 
-                <img src="imgs/girl-with-cow.webp" alt="Pige sammen med en ko" class="rounded-main">
+                <img src="imgs/girl-with-cow.webp" alt="Pige sammen med en ko"
+                    class="aspect-[4/5] size-full rounded-main object-cover md:aspect-auto">
 
                 <form class="rounded-main bg-white p-card">
                     <p class="text-small text-lightred">UNGE MELLEM 18-28 ÅR</p>
@@ -211,13 +213,40 @@
                     <p class=" max-w-[25rem] md:max-w-[34rem] py-[0.5rem]">Vælg selv den betalingsform, der passer
                         bedst til dig og din økonomi.</p>
 
-                    <div class="grid gap-[1rem] grid-cols-2">
-                        <div class=" border-[1rem] border-beige">
-                            <p>Månedligt</p>
-                        </div>
-                        <div></div>
+                    <div class="grid gap-[1rem] grid-cols-2"">
+                <label
+                    class=" group cursor-pointer rounded-button border-[0.2rem] border-darkbeige p-[1rem]
+                        has-checked:border-lightred has-checked:bg-lightred/10">
+                        <span class="flex items-center gap-[0.5rem] font-bold text-card-sm pb-[0.8rem]">
+                            <input type="radio" name="betaling" value="month" class="size-[1rem] accent-lightred"
+                                checked>
+                            Månedligt
+                        </span>
+                        <span class="block text-section-sm font-bold text-lightred pb-[0.2rem]">16 kr.</span>
+                        <span class="block font-bold text-card-sm pb-[0.2rem]">Om måneden</span>
+                        <span class="block text-lightgrey text-[0.8rem] pb-[0.2rem]">Betal lidt hver måned</span>
+                        </label>
+                        <label
+                            class=" group cursor-pointer rounded-button border-[0.2rem] border-beige p-[1rem]
+                                                                has-checked:border-lightred has-checked:bg-lightred/10">
+                            <span class="flex items-center gap-[0.5rem] font-bold text-card-sm pb-[0.8rem]">
+                                <input type="radio" name="betaling" value="month" class="size-[1rem] accent-lightred">
+                                Månedligt
+                            </span>
+                            <span class="block text-section-sm font-bold text-lightred pb-[0.2rem]">16 kr.</span>
+                            <span class="block font-bold text-card-sm pb-[0.2rem]">Om måneden</span>
+                            <span class="block text-lightgrey text-[0.8rem] pb-[0.2rem]">Betal lidt hver måned</span>
+                        </label>
                     </div>
-                </form>
+                    <h3>Dine oplysninger</h3>
+                    <div>
+                        <label></label>
+                        <label></label>
+                        <label></label>
+                        <label></label>
+                    </div>
+            </div>
+            </form>
             </div>
 
         </section>
@@ -231,7 +260,8 @@
                         inspiration, mød
                         andre dyrevenner, og få et indblik i, hvordan vi sammen gør en forskel.</p>
                     <div">
-                        <a href="#" class="text-lightred italic font-bold items-center flex w-fit gap-[0.5rem]">Find os
+                        <a href="#" class="text-lightred italic font-bold items-center flex w-fit gap-[0.5rem]">Find
+                            os
                             her<img class="size-[1rem]" src="icons/arrow-red.png" alt="Pil ikon"></a>
                 </div>
             </div>
