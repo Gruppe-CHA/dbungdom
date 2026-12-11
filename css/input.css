@@ -15,6 +15,7 @@
 
   /* radius */
   --radius-main: 1.5rem;
+  --radius-medium: 1rem;
   --radius-button: 0.3rem;
 
   /* font size */
@@ -72,7 +73,7 @@
   --spacing-page: 1rem;
   --spacing-page-lg: 2rem;
   --spacing-section: 2.5rem;
-  --spacing-section-lg: 6rem;
+  --spacing-section-lg: 7rem;
   --spacing-heading: 0.75rem;
   --spacing-content: 2rem;
   --spacing-grid: 1rem;
