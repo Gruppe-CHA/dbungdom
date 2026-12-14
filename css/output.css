@@ -292,6 +292,10 @@
     width: 1rem;
     height: 1rem;
   }
+  .size-\[2rem\] {
+    width: 2rem;
+    height: 2rem;
+  }
   .size-\[3rem\] {
     width: 3rem;
     height: 3rem;
@@ -305,6 +309,9 @@
   }
   .h-\[2\.5rem\] {
     height: 2.5rem;
+  }
+  .h-\[10rem\] {
+    height: 10rem;
   }
   .h-\[12rem\] {
     height: 12rem;
@@ -593,6 +600,9 @@
   .pb-\[0\.3rem\] {
     padding-bottom: 0.3rem;
   }
+  .pb-\[0\.5rem\] {
+    padding-bottom: 0.5rem;
+  }
   .pb-\[0\.8rem\] {
     padding-bottom: 0.8rem;
   }
@@ -733,6 +743,12 @@
   }
   .aria-\[current\=page\]\:bg-beige[aria-current="page"] {
     background-color: var(--color-beige);
+  }
+  .aria-\[current\=page\]\:bg-beige\/40[aria-current="page"] {
+    background-color: color-mix(in srgb, #f5f0e6 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-beige) 40%, transparent);
+    }
   }
   .aria-\[current\=page\]\:bg-white\/40[aria-current="page"] {
     background-color: color-mix(in srgb, #ffffff 40%, transparent);
