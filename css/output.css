@@ -413,6 +413,9 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
   .rounded-button {
     border-radius: var(--radius-button);
   }
@@ -634,12 +637,6 @@
   }
   .text-\[1\.2rem\] {
     font-size: 1.2rem;
-  }
-  .text-\[1\.5rem\] {
-    font-size: 1.5rem;
-  }
-  .text-\[1rem\] {
-    font-size: 1rem;
   }
   .text-\[5rem\] {
     font-size: 5rem;
