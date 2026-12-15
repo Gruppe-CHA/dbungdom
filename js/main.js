@@ -16,7 +16,6 @@ burger.addEventListener("click", () => {
 
 // Ord skrivnings effekt
 
-// skriv ord bogstav for bogstav
 const writeWords = document.querySelectorAll("[data-word]");
 
 function writeWord(el) {
