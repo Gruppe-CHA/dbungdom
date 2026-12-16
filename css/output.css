@@ -14,6 +14,8 @@
     --text-sm--line-height: calc(1.25 / 0.875);
     --text-xl: 1.25rem;
     --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
     --font-weight-bold: 700;
     --blur-md: 12px;
     --default-font-family: var(--font-sans);
@@ -702,6 +704,9 @@
   }
   .break-all {
     word-break: break-all;
+  }
+  .text-blue-600 {
+    color: var(--color-blue-600);
   }
   .text-blue-600\/100 {
     color: var(--color-blue-600);
