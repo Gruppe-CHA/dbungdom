@@ -20,6 +20,7 @@
     --color-lightgrey: #5d5d5d;
     --color-darkbeige: #dfd0bb;
     --radius-main: 1.5rem;
+    --radius-medium: 1rem;
     --radius-button: 0.3rem;
     --text-hero: 2.5rem;
     --text-hero--line-height: 1;
@@ -43,11 +44,13 @@
     --text-card-sm: 1.125rem;
     --text-card-sm--line-height: 1.3;
     --text-card-sm--font-weight: 700;
+    --text-body: 1.1rem;
+    --text-body--line-height: 1.5;
     --text-small: 0.9rem;
     --spacing-page: 1rem;
     --spacing-page-lg: 2rem;
     --spacing-section: 2.5rem;
-    --spacing-section-lg: 6rem;
+    --spacing-section-lg: 7rem;
     --spacing-heading: 0.75rem;
     --spacing-content: 2rem;
     --spacing-card: 2rem;
@@ -238,8 +241,14 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .mt-\[1rem\] {
+    margin-top: 1rem;
+  }
   .mt-\[2rem\] {
     margin-top: 2rem;
+  }
+  .mt-\[12rem\] {
+    margin-top: 12rem;
   }
   .mt-content {
     margin-top: var(--spacing-content);
@@ -259,15 +268,6 @@
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
-  .aspect-\[4\/3\] {
-    aspect-ratio: 4/3;
-  }
-  .aspect-\[4\/5\] {
-    aspect-ratio: 4/5;
-  }
   .aspect-\[5\/3\] {
     aspect-ratio: 5/3;
   }
@@ -276,6 +276,9 @@
   }
   .aspect-\[12\/5\] {
     aspect-ratio: 12/5;
+  }
+  .aspect-\[16\/9\] {
+    aspect-ratio: 16/9;
   }
   .aspect-square {
     aspect-ratio: 1 / 1;
@@ -288,6 +291,14 @@
     width: 1rem;
     height: 1rem;
   }
+  .size-\[2\.5rem\] {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  .size-\[2rem\] {
+    width: 2rem;
+    height: 2rem;
+  }
   .size-full {
     width: 100%;
     height: 100%;
@@ -298,29 +309,32 @@
   .h-\[2\.5rem\] {
     height: 2.5rem;
   }
-  .h-\[95vhs\] {
-    height: 95vhs;
+  .h-\[12rem\] {
+    height: 12rem;
+  }
+  .h-\[85svh\] {
+    height: 85svh;
   }
   .h-full {
     height: 100%;
   }
+  .min-h-\[15rem\] {
+    min-height: 15rem;
+  }
   .min-h-\[24rem\] {
     min-height: 24rem;
   }
-  .w-\[12rem\] {
-    width: 12rem;
+  .w-\[16rem\] {
+    width: 16rem;
+  }
+  .w-auto {
+    width: auto;
   }
   .w-fit {
     width: fit-content;
   }
   .w-full {
     width: 100%;
-  }
-  .max-w-\[15rem\] {
-    max-width: 15rem;
-  }
-  .max-w-\[20rem\] {
-    max-width: 20rem;
   }
   .max-w-\[22rem\] {
     max-width: 22rem;
@@ -334,23 +348,28 @@
   .max-w-\[30rem\] {
     max-width: 30rem;
   }
+  .max-w-\[32rem\] {
+    max-width: 32rem;
+  }
   .max-w-\[36rem\] {
     max-width: 36rem;
   }
   .max-w-\[40rem\] {
     max-width: 40rem;
   }
-  .border-collapse {
-    border-collapse: collapse;
+  .reveal {
+    animation: fade-op linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
   }
   .cursor-pointer {
     cursor: pointer;
   }
-  .resize {
-    resize: both;
-  }
   .scroll-mt-\[10rem\] {
     scroll-margin-top: 10rem;
+  }
+  .scroll-pt-\[6rem\] {
+    scroll-padding-top: 6rem;
   }
   .list-none {
     list-style-type: none;
@@ -376,6 +395,9 @@
   .justify-end {
     justify-content: flex-end;
   }
+  .justify-start {
+    justify-content: flex-start;
+  }
   .gap-\[0\.5rem\] {
     gap: 0.5rem;
   }
@@ -397,19 +419,21 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
   .rounded-button {
     border-radius: var(--radius-button);
   }
   .rounded-main {
     border-radius: var(--radius-main);
   }
-  .rounded-t-main {
-    border-top-left-radius: var(--radius-main);
-    border-top-right-radius: var(--radius-main);
+  .rounded-medium {
+    border-radius: var(--radius-medium);
   }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
+  .rounded-t-medium {
+    border-top-left-radius: var(--radius-medium);
+    border-top-right-radius: var(--radius-medium);
   }
   .border-2 {
     border-style: var(--tw-border-style);
@@ -444,10 +468,10 @@
   .bg-white {
     background-color: var(--color-white);
   }
-  .bg-white\/20 {
-    background-color: color-mix(in srgb, #ffffff 20%, transparent);
+  .bg-white\/60 {
+    background-color: color-mix(in srgb, #ffffff 60%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-white) 20%, transparent);
+      background-color: color-mix(in oklab, var(--color-white) 60%, transparent);
     }
   }
   .bg-linear-to-r {
@@ -463,10 +487,6 @@
       --tw-gradient-position: to top in oklab;
     }
     background-image: linear-gradient(var(--tw-gradient-stops));
-  }
-  .from-black {
-    --tw-gradient-from: var(--color-black);
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
   .from-black\/40 {
     --tw-gradient-from: color-mix(in srgb, #000 40%, transparent);
@@ -486,6 +506,9 @@
     --tw-gradient-to: transparent;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .object-contain {
+    object-fit: contain;
+  }
   .object-cover {
     object-fit: cover;
   }
@@ -494,6 +517,9 @@
   }
   .p-8 {
     padding: calc(var(--spacing) * 8);
+  }
+  .p-\[0\.5rem\] {
+    padding: 0.5rem;
   }
   .p-\[0\.8em\] {
     padding: 0.8em;
@@ -510,6 +536,9 @@
   .px-\[1\.2rem\] {
     padding-inline: 1.2rem;
   }
+  .px-\[1rem\] {
+    padding-inline: 1rem;
+  }
   .px-page {
     padding-inline: var(--spacing-page);
   }
@@ -522,14 +551,17 @@
   .py-\[0\.6rem\] {
     padding-block: 0.6rem;
   }
+  .py-\[0\.7rem\] {
+    padding-block: 0.7rem;
+  }
   .py-\[0\.8rem\] {
     padding-block: 0.8rem;
   }
   .py-\[2rem\] {
     padding-block: 2rem;
   }
-  .py-card {
-    padding-block: var(--spacing-card);
+  .py-\[3rem\] {
+    padding-block: 3rem;
   }
   .py-heading {
     padding-block: var(--spacing-heading);
@@ -546,11 +578,23 @@
   .pt-\[1rem\] {
     padding-top: 1rem;
   }
+  .pt-\[3rem\] {
+    padding-top: 3rem;
+  }
   .pt-\[8rem\] {
     padding-top: 8rem;
   }
+  .pt-page {
+    padding-top: var(--spacing-page);
+  }
   .pb-\[0\.2rem\] {
     padding-bottom: 0.2rem;
+  }
+  .pb-\[0\.3rem\] {
+    padding-bottom: 0.3rem;
+  }
+  .pb-\[0\.5rem\] {
+    padding-bottom: 0.5rem;
   }
   .pb-\[0\.8rem\] {
     padding-bottom: 0.8rem;
@@ -564,8 +608,14 @@
   .pb-\[2rem\] {
     padding-bottom: 2rem;
   }
+  .pb-card {
+    padding-bottom: var(--spacing-card);
+  }
   .text-center {
     text-align: center;
+  }
+  .text-left {
+    text-align: left;
   }
   .text-card-sm {
     font-size: var(--text-card-sm);
@@ -580,8 +630,17 @@
   .text-\[0\.8rem\] {
     font-size: 0.8rem;
   }
+  .text-\[1\.1rem\] {
+    font-size: 1.1rem;
+  }
   .text-\[1\.2rem\] {
     font-size: 1.2rem;
+  }
+  .text-\[1\.5rem\] {
+    font-size: 1.5rem;
+  }
+  .text-\[3\.2rem\] {
+    font-size: 3.2rem;
   }
   .text-\[5rem\] {
     font-size: 5rem;
@@ -630,16 +689,8 @@
   .accent-lightred {
     accent-color: var(--color-lightred);
   }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
-  }
   .backdrop-blur-md {
     --tw-backdrop-blur: blur(var(--blur-md));
-    -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
-    backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
-  }
-  .backdrop-filter {
     -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
     backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
   }
@@ -648,6 +699,32 @@
   }
   :is(:where(.group):is([open], :popover-open, :open) .group-open\:hidden) {
     display: none;
+  }
+  @media (hover: hover) {
+    .hover\:bg-lightred\/80:hover {
+      background-color: color-mix(in srgb, #ff503c 80%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-lightred\/80:hover {
+        background-color: color-mix(in oklab, var(--color-lightred) 80%, transparent);
+      }
+    }
+    .hover\:text-lightred\/80:hover {
+      color: color-mix(in srgb, #ff503c 80%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:text-lightred\/80:hover {
+        color: color-mix(in oklab, var(--color-lightred) 80%, transparent);
+      }
+    }
+    .hover\:text-white\/80:hover {
+      color: color-mix(in srgb, #ffffff 80%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:text-white\/80:hover {
+        color: color-mix(in oklab, var(--color-white) 80%, transparent);
+      }
+    }
   }
   .has-checked\:border-lightred:has(:checked) {
     border-color: var(--color-lightred);
@@ -661,6 +738,18 @@
   .aria-\[current\=page\]\:bg-beige[aria-current="page"] {
     background-color: var(--color-beige);
   }
+  .aria-\[current\=page\]\:bg-beige\/40[aria-current="page"] {
+    background-color: color-mix(in srgb, #f5f0e6 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-beige) 40%, transparent);
+    }
+  }
+  .aria-\[current\=page\]\:bg-white\/40[aria-current="page"] {
+    background-color: color-mix(in srgb, #ffffff 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 40%, transparent);
+    }
+  }
   .aria-\[current\=page\]\:underline[aria-current="page"] {
     text-decoration-line: underline;
   }
@@ -672,6 +761,11 @@
   }
   .aria-\[current\=page\]\:underline-offset-\[0\.5rem\][aria-current="page"] {
     text-underline-offset: 0.5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .motion-reduce\:animate-none {
+      animation: none;
+    }
   }
   @media (width >= 40rem) {
     .sm\:grid-cols-2 {
@@ -700,11 +794,17 @@
     .md\:mx-\[4rem\] {
       margin-inline: 4rem;
     }
+    .md\:mt-0 {
+      margin-top: 0px;
+    }
     .md\:block {
       display: block;
     }
     .md\:flex {
       display: flex;
+    }
+    .md\:hidden {
+      display: none;
     }
     .md\:aspect-\[4\/5\] {
       aspect-ratio: 4/5;
@@ -715,47 +815,18 @@
     .md\:aspect-square {
       aspect-ratio: 1 / 1;
     }
+    .md\:size-\[3rem\] {
+      width: 3rem;
+      height: 3rem;
+    }
     .md\:h-\[3\.8rem\] {
       height: 3.8rem;
-    }
-    .md\:h-\[20vh\] {
-      height: 20vh;
-    }
-    .md\:h-\[30vh\] {
-      height: 30vh;
-    }
-    .md\:h-\[38vh\] {
-      height: 38vh;
-    }
-    .md\:h-\[39vh\] {
-      height: 39vh;
-    }
-    .md\:h-\[40vh\] {
-      height: 40vh;
-    }
-    .md\:h-\[41vh\] {
-      height: 41vh;
-    }
-    .md\:h-\[50vh\] {
-      height: 50vh;
-    }
-    .md\:h-\[70vh\] {
-      height: 70vh;
     }
     .md\:h-\[80vh\] {
       height: 80vh;
     }
-    .md\:h-\[100vh\] {
-      height: 100vh;
-    }
-    .md\:h-\[340vh\] {
-      height: 340vh;
-    }
-    .md\:max-w-\[25rem\] {
-      max-width: 25rem;
-    }
-    .md\:max-w-\[30rem\] {
-      max-width: 30rem;
+    .md\:min-h-\[24rem\] {
+      min-height: 24rem;
     }
     .md\:max-w-\[34rem\] {
       max-width: 34rem;
@@ -778,6 +849,9 @@
     .md\:grid-rows-2 {
       grid-template-rows: repeat(2, minmax(0, 1fr));
     }
+    .md\:flex-row {
+      flex-direction: row;
+    }
     .md\:gap-\[2rem\] {
       gap: 2rem;
     }
@@ -786,6 +860,9 @@
     }
     .md\:gap-\[4rem\] {
       gap: 4rem;
+    }
+    .md\:rounded-main {
+      border-radius: var(--radius-main);
     }
     .md\:object-center {
       object-position: center;
@@ -808,31 +885,37 @@
     .md\:py-\[3rem\] {
       padding-block: 3rem;
     }
-    .md\:pt-\[8rem\] {
-      padding-top: 8rem;
+    .md\:py-page {
+      padding-block: var(--spacing-page);
     }
-    .md\:pt-\[12rem\] {
-      padding-top: 12rem;
+    .md\:pt-\[10rem\] {
+      padding-top: 10rem;
     }
-    .md\:pb-\[2rem\] {
-      padding-bottom: 2rem;
+    .md\:pt-page-lg {
+      padding-top: var(--spacing-page-lg);
     }
     .md\:pb-\[3rem\] {
       padding-bottom: 3rem;
+    }
+    .md\:text-section {
+      font-size: var(--text-section);
+      line-height: var(--tw-leading, var(--text-section--line-height));
+      font-weight: var(--tw-font-weight, var(--text-section--font-weight));
     }
     .md\:text-section-sm-lg {
       font-size: var(--text-section-sm-lg);
       line-height: var(--tw-leading, var(--text-section-sm-lg--line-height));
       font-weight: var(--tw-font-weight, var(--text-section-sm-lg--font-weight));
     }
+    .md\:text-body {
+      font-size: var(--text-body);
+      line-height: var(--tw-leading, var(--text-body--line-height));
+    }
     .md\:text-\[1\.5rem\] {
       font-size: 1.5rem;
     }
     .md\:text-\[7rem\] {
       font-size: 7rem;
-    }
-    .md\:text-\[clamp\(2\.5rem\,4vw\,4rem\)\] {
-      font-size: clamp(2.5rem, 4vw, 4rem);
     }
   }
 }
@@ -869,6 +952,20 @@
     font-size: var(--text-card-sm);
     line-height: var(--text-card-sm--line-height);
     font-weight: var(--text-card-sm--font-weight);
+  }
+  p {
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+}
+@keyframes fade-op {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 @property --tw-border-style {
@@ -926,11 +1023,6 @@
   syntax: "*";
   inherits: false;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @property --tw-backdrop-blur {
   syntax: "*";
   inherits: false;
@@ -982,7 +1074,6 @@
       --tw-gradient-to-position: 100%;
       --tw-leading: initial;
       --tw-font-weight: initial;
-      --tw-outline-style: solid;
       --tw-backdrop-blur: initial;
       --tw-backdrop-brightness: initial;
       --tw-backdrop-contrast: initial;

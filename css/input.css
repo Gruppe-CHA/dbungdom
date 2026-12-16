@@ -8,6 +8,7 @@
   /* colors */
   --color-beige: #f5f0e6;
   --color-white: #ffffff;
+  --color-darkred: #c4161c;
   --color-lightred: #ff503c;
   --color-green: #648164;
   --color-lightgrey: #5d5d5d;
@@ -15,6 +16,7 @@
 
   /* radius */
   --radius-main: 1.5rem;
+  --radius-medium: 1rem;
   --radius-button: 0.3rem;
 
   /* font size */
@@ -57,8 +59,8 @@
   --text-card-sm--font-weight: 700;
 
   /* body */
-  --text-body: 1rem;
-  --text-body--line-height: 1.6;
+  --text-body: 1.1rem;
+  --text-body--line-height: 1.5;
 
   /* small heading */
   --text-small: 0.9rem;
@@ -72,7 +74,7 @@
   --spacing-page: 1rem;
   --spacing-page-lg: 2rem;
   --spacing-section: 2.5rem;
-  --spacing-section-lg: 6rem;
+  --spacing-section-lg: 7rem;
   --spacing-heading: 0.75rem;
   --spacing-content: 2rem;
   --spacing-grid: 1rem;
@@ -129,4 +131,26 @@
     line-height: var(--text-card-sm--line-height);
     font-weight: var(--text-card-sm--font-weight);
   }
+
+  p {
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+}
+
+@keyframes fade-op {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility reveal {
+  animation: fade-op linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 100%;
 }

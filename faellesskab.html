@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fællesskab og frivillighed</title>
     <link rel="stylesheet" href="css/output.css">
+    <link rel="icon" href="/icons/favicon2.png">
 </head>
 
 <body>
 
     <header>
-        <nav class="py-card">
+        <nav class="py-[0.8rem]">
             <ul class="flex gap-[1.5rem] md:gap-[4rem] justify-center">
                 <li>
                     <a href="https://www.dyrenesbeskyttelse.dk/">
@@ -31,49 +32,45 @@
     <main class="bg-beige">
         <div class="sticky top-[-1rem] z-50 h-0 md:top-[-2rem]">
             <nav
-                class="relative top-[2rem] mx-[2rem] grid grid-cols-2 items-center rounded-main bg-white/20 px-page py-page backdrop-blur-md md:top-[3rem] md:mx-[4rem] md:grid-cols-[1fr_auto_1fr] md:px-card">
+                class="relative top-[2rem] mx-[2rem] grid grid-cols-2 items-center rounded-medium md:rounded-main bg-white/60 px-page py-page backdrop-blur-md md:top-[3rem] md:mx-[4rem] md:grid-cols-[1fr_auto_1fr] md:px-card">
 
                 <a href="index.html" class="justify-self-start">
-                    <img class="h-[2.5rem] md:h-[3.8rem]" src="icons/logo.png" alt="Dyrenes Beskyttelse Ungdom">
+                    <img class="h-[2.5rem] md:h-[3.8rem]" src="icons/logo-red.svg" alt="Dyrenes Beskyttelse Ungdom">
                 </a>
 
-                <ul
-                    class="hidden gap-[2rem] rounded-button bg-white p-[0.8em] text-small font-bold text-lightred md:flex">
+                <button id="burger" class="justify-self-end p-[0.5rem] md:hidden" aria-label="Åbn menu"
+                    aria-expanded="false" aria-controls="menu">
+                    <img id="burger-icon" src="icons/burger.svg" alt="" class="size-[1.5rem]">
+                </button>
 
-                    <li>
-                        <a href="index.html"
-                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">
-                            UNGDOMSMEDLEMSKAB
-                        </a>
+                <ul id="menu"
+                    class="hidden col-span-2 mt-[1rem] flex-col gap-[0.5rem] rounded-button bg-lightred p-[0.8em] text-small font-bold text-white md:col-span-1 md:mt-0 md:flex md:flex-row md:gap-[2rem]">
+                    <li><a href="index.html"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-white/40">UNGDOMSMEDLEMSKAB</a>
                     </li>
-
-                    <li>
-                        <a href="faellesskab.html" aria-current="page"
-                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige">
-                            FÆLLESSKAB OG FRIVILLIGHED
-                        </a>
-                    </li>
-
+                    <li><a href="faellesskab.html" aria-current="page"
+                            class="block rounded-button px-page py-heading aria-[current=page]:bg-beige/40">FÆLLESSKAB
+                            OG
+                            FRIVILLIGHED</a></li>
                 </ul>
 
                 <div
-                    class="justify-self-end rounded-button bg-lightred px-page py-heading font-bold uppercase text-white md:px-card">
-                    <a href="#" class="text-white">STØT</a>
+                    class="hidden justify-self-end rounded-button bg-lightred px-page py-heading font-bold uppercase text-white md:block md:px-card hover:bg-lightred/80">
+                    <a href="#" class="bg-lightred rounded-button text-white">STØT</a>
                 </div>
 
             </nav>
         </div>
-        <h1>DB-Ungdomsfællesskabet</h1>
 
-        <section class="px-section pt-[8rem] pb-[2rem] md:px-section-lg md:pt-[12rem] md:pb-[3rem]">
+        <section class="px-section pt-page pb-[2rem] md:px-section-lg md:pt-page-lg md:pb-[3rem]">
 
             <div class="grid gap-[1rem] md:grid-cols-2">
 
                 <!-- Overskrift, tekst og knap -->
 
-                <div class="flex flex-col justify-center py-[2rem]">
+                <div class="flex flex-col justify-center pt-[8rem] pb-[2rem] md:pt-[10rem]">
 
-                    <h1 class="text-lightred">
+                    <h1 class="text-[3.2rem] text-lightred">
                         Sammen for dyrene
                     </h1>
 
@@ -102,7 +99,7 @@
 
                 <div class="hidden md:block">
 
-                    <img class="w-full aspect-[4/3] object-cover rounded-main" src="imgs/hero-faellesskab.webp"
+                    <img class="w-full aspect-square object-cover rounded-main" src="imgs/hero-img-faelleskab.webp"
                         alt="Frivillig med en hund">
 
                 </div>
@@ -190,9 +187,7 @@
 
                     <h2>
                         Bliv en del af
-                        <span class="italic text-lightred">
-                            fællesskabet
-                        </span>
+                        <span data-word class="italic text-lightred">fællesskabet</span>
                     </h2>
 
                     <div class="mt-heading max-w-[36rem]">
@@ -238,12 +233,60 @@
                 <div class="order-1 md:order-2">
 
                     <img class="w-full aspect-[5/3] md:aspect-square object-cover rounded-main"
-                        src="imgs/faellesskab.webp" alt="Unge samlet i et fællesskab">
+                        src="imgs/faellesskabs-sektion-DBfaelleskab.webp" alt="Unge samlet i et fællesskab">
 
                 </div>
 
             </div>
 
+        </section>
+
+        <!--------------- Oplev fælleskabet -------------------->
+        <section class="px-section py-[3rem] md:px-section-lg md:py-[3rem]">
+            <div class="pb-[1.5rem]">
+                <h2 class="reveal motion-reduce:animate-none">Oplev <span data-word
+                        class="italic text-lightred">fælleskabet</span></h2>
+                <p class=" max-w-[28rem] md:max-w-[36rem]  py-[0.5rem]">Deltag i spændende aktiviteter, lær nyt, og mød
+                    andre unge med samme engagement.</p>
+            </div>
+            <div class="grid gap-[2rem] md:grid-cols-3 md:gap-[3rem]">
+                <div class="bg-white rounded-medium">
+                    <img src="imgs/oplevfaellesskab-pic1.webp" alt="2 Piger der fodre en hund og en kat"
+                        class="rounded-t-medium">
+                    <div class="p-card">
+                        <h3 class="text-lightred">Sociale arrangementer</h3>
+                        <p class="max-w-[22rem] pt-[0.5rem] pb-[1rem]">Mød andre unge, del din interesse for dyr, og
+                            skab nye relationer gennem hyggelige og sociale oplevelser.</p>
+                    </div>
+                </div>
+                <div class=" bg-white rounded-medium">
+                    <img src="imgs/presentation-img.webp" alt="Billede af tal fra Dyrenes Beskyttelse"
+                        class="rounded-t-medium">
+                    <div class="p-card">
+                        <h3 class="text-lightred">Workshops og events</h3>
+                        <p class="max-w-[22rem] pt-[0.5rem] pb-[1rem]">Udvid din viden om dyr og dyrevelfærd, og få
+                            inspiration til, hvordan du selv kan gøre en forskel.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-medium">
+                    <img src="imgs/oplevfaellesskab-pic3.webp" alt="Billede af hund svøbt ind i håndklæde"
+                        class="rounded-t-medium">
+                    <div class="p-card">
+                        <h3 class="text-lightred">Kampagner og initiativer</h3>
+                        <p class="max-w-[22rem] pt-[0.5rem] pb-[1rem]">Vær med til at sætte fokus på dyrevelfærd, skabe
+                            opmærksomhed og engagere andre i vigtige mærkesager.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-[1.5rem]">
+                <a class="mx-auto flex w-fit justify-center items-center gap-[0.5rem] rounded-button bg-lightred px-[1.2rem] py-[0.6rem] font-bold text-white hover:bg-lightred/80"
+                    href="">Se kommende aktiviteter
+                    <img class="size-[1rem]" src="icons/arrow2.png" alt="Pil ikon">
+                </a>
+            </div>
         </section>
 
         <section id="frivillig" class="px-section py-[2rem] md:px-section-lg md:py-[3rem] scroll-mt-[10rem]">
@@ -255,7 +298,7 @@
                 <div class="order-2 md:order-1">
 
                     <img class="w-full aspect-square md:aspect-[4/5] object-cover rounded-main"
-                        src="imgs/frivillige.webp" alt="To frivillige går tur med hunde">
+                        src="imgs/frivillig-sektion-DBungdomfaelleskab.webp" alt="To frivillige går tur med hunde">
 
                 </div>
 
@@ -269,9 +312,7 @@
 
                     <h2>
                         Din tid kan gøre en
-                        <span class="italic text-lightred">
-                            forskel
-                        </span>
+                        <span data-word class="italic text-lightred">forskel</span>
                     </h2>
 
                     <div class="mt-heading max-w-[36rem]">
@@ -293,7 +334,8 @@
 
                         <p class="mt-content">
                             Uanset hvad du vælger, bliver du en del af
-                            et fællesskab af frivillige over hele landet,
+                            et fællesskab af
+                            frivillige over hele landet,
                             som arbejder for, at alle dyr har det godt.
                         </p>
 
@@ -346,6 +388,50 @@
 
         </section>
 
+        <!------------------------Frivillig fordele sektion--------------------->
+        <section class="px-section py-[3rem] md:px-section-lg md:py-[3rem]">
+            <div class="pb-[1.5rem]">
+                <h2>Fordelene ved at være <span data-word class="italic text-lightred">frivillig</span></h2>
+                <p class=" max-w-[28rem] md:max-w-[36rem]  py-[0.5rem]">Som frivillig gør du ikke kun en forskel for
+                    dyrene. Du får også nye oplevelser, værdifuld erfaring og et fællesskab med
+                    andre, der deler din kærlighed til dyr.</p>
+            </div>
+            <div class="grid gap-[2rem] md:grid-cols-3 md:gap-[3rem]">
+                <div>
+                    <img src="icons/taet-paa-dyrene.png" alt="Ikon af hund og kat"
+                        class="mx-auto h-[12rem] w-auto object-contain">
+                    <div class="p-card">
+                        <h3 class="text-center pb-[0.5rem]">Kom tæt på dyrene</h3>
+                        <p class="text-left">Få unikke oplevelser med forskellige dyr, lær mere om deres behov, og få
+                            et personligt indblik i arbejdet med
+                            dyrevelfærd.</p>
+                    </div>
+                </div>
+                <div class="w-fit mx-auto">
+                    <img src="icons/goer-en-forskel.png" alt="Ikon af hånd og pote"
+                        class="mx-auto h-[12rem] w-auto object-contain">
+                    <div class="p-card">
+                        <h3 class="text-center pb-[0.5rem]">Gør en forskel</h3>
+                        <p class="text-left">Brug din fritid på noget meningsfuldt, og vær med til at skabe en
+                            tryggere og bedre fremtid for dyr, der har brug for
+                            din hjælp.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <img src="icons/styrk-dit-cv-hue8.png" alt="Ikon af dimitionshue"
+                        class="mx-auto h-[12rem] w-auto object-contain">
+                    <div class="p-card">
+                        <h3 class="text-center pb-[0.5rem]">Styrk dit CV</h3>
+                        <p class="text-left">Få værdifuld erfaring med ansvar og samarbejde, udvikl dine personlige
+                            kompetencer, og styrk dit CV til dit fremtidige
+                            arbejdsliv.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
 
         <!-- FAQ -->
 
@@ -514,7 +600,7 @@
 
                 <div class="order-1 md:order-2">
 
-                    <img class="w-full aspect-[5/4] object-cover rounded-main" src="imgs/faq.webp"
+                    <img class="w-full aspect-[5/4] object-cover rounded-main" src="imgs/questions-faelleskab.webp"
                         alt="Frivillig der kæler med en hund">
 
                 </div>
@@ -535,8 +621,7 @@
 
                         <a href="index.html">
 
-                            <img class="w-[12rem]" src="icons/logo-white.png" alt="Dyrenes Beskyttelse Ungdom">
-
+                            <img class="w-[16rem]" src="icons/logo-white.svg" alt="Dyrenes Beskyttelse Ungdom">
                         </a>
 
                     </div>
@@ -620,15 +705,15 @@
                         <div class="flex gap-[0.5rem] mt-heading">
 
                             <a href="#" aria-label="Instagram">
-                                <img class="size-[1.5rem]" src="icons/instagram.png" alt="">
+                                <img class="size-[2rem]" src="icons/instagram.svg" alt="Instagram logo">
                             </a>
 
                             <a href="#" aria-label="Facebook">
-                                <img class="size-[1.5rem]" src="icons/facebook.png" alt="">
+                                <img class="size-[2rem]" src="icons/facebook.svg" alt="Facebook logo">
                             </a>
 
                             <a href="#" aria-label="LinkedIn">
-                                <img class="size-[1.5rem]" src="icons/linkedin.png" alt="">
+                                <img class="size-[2rem]" src="icons/linkedin.svg" alt="Linkedin logo">
                             </a>
 
                         </div>
@@ -652,6 +737,7 @@
         </footer>
 
     </main>
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>
