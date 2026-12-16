@@ -283,6 +283,10 @@
   .aspect-square {
     aspect-ratio: 1 / 1;
   }
+  .size-\[1\.2rem\] {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
   .size-\[1\.5rem\] {
     width: 1.5rem;
     height: 1.5rem;
@@ -724,6 +728,15 @@
       .hover\:text-white\/80:hover {
         color: color-mix(in oklab, var(--color-white) 80%, transparent);
       }
+    }
+    .hover\:opacity-60:hover {
+      opacity: 60%;
+    }
+    .hover\:opacity-70:hover {
+      opacity: 70%;
+    }
+    .hover\:opacity-80:hover {
+      opacity: 80%;
     }
   }
   .has-checked\:border-lightred:has(:checked) {
