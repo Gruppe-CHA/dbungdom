@@ -268,9 +268,6 @@
   .hidden {
     display: none;
   }
-  .aspect-\[4\/3\] {
-    aspect-ratio: 4/3;
-  }
   .aspect-\[5\/3\] {
     aspect-ratio: 5/3;
   }
@@ -283,11 +280,12 @@
   .aspect-\[16\/9\] {
     aspect-ratio: 16/9;
   }
-  .aspect-\[323\/307\] {
-    aspect-ratio: 323/307;
-  }
   .aspect-square {
     aspect-ratio: 1 / 1;
+  }
+  .size-\[1\.2rem\] {
+    width: 1.2rem;
+    height: 1.2rem;
   }
   .size-\[1\.5rem\] {
     width: 1.5rem;
@@ -304,10 +302,6 @@
   .size-\[2rem\] {
     width: 2rem;
     height: 2rem;
-  }
-  .size-\[3rem\] {
-    width: 3rem;
-    height: 3rem;
   }
   .size-full {
     width: 100%;
@@ -327,12 +321,6 @@
   }
   .h-full {
     height: 100%;
-  }
-  .min-h-\[10rem\] {
-    min-height: 10rem;
-  }
-  .min-h-\[14rem\] {
-    min-height: 14rem;
   }
   .min-h-\[15rem\] {
     min-height: 15rem;
@@ -630,9 +618,6 @@
   .text-center {
     text-align: center;
   }
-  .text-justify {
-    text-align: justify;
-  }
   .text-left {
     text-align: left;
   }
@@ -640,11 +625,6 @@
     font-size: var(--text-card-sm);
     line-height: var(--tw-leading, var(--text-card-sm--line-height));
     font-weight: var(--tw-font-weight, var(--text-card-sm--font-weight));
-  }
-  .text-section {
-    font-size: var(--text-section);
-    line-height: var(--tw-leading, var(--text-section--line-height));
-    font-weight: var(--tw-font-weight, var(--text-section--font-weight));
   }
   .text-section-sm {
     font-size: var(--text-section-sm);
@@ -663,20 +643,8 @@
   .text-\[1\.5rem\] {
     font-size: 1.5rem;
   }
-  .text-\[1\.8rem\] {
-    font-size: 1.8rem;
-  }
-  .text-\[2\.5rem\] {
-    font-size: 2.5rem;
-  }
-  .text-\[2rem\] {
-    font-size: 2rem;
-  }
   .text-\[3\.2rem\] {
     font-size: 3.2rem;
-  }
-  .text-\[3rem\] {
-    font-size: 3rem;
   }
   .text-\[5rem\] {
     font-size: 5rem;
@@ -761,6 +729,15 @@
         color: color-mix(in oklab, var(--color-white) 80%, transparent);
       }
     }
+    .hover\:opacity-60:hover {
+      opacity: 60%;
+    }
+    .hover\:opacity-70:hover {
+      opacity: 70%;
+    }
+    .hover\:opacity-80:hover {
+      opacity: 80%;
+    }
   }
   .has-checked\:border-lightred:has(:checked) {
     border-color: var(--color-lightred);
@@ -811,9 +788,6 @@
   @media (width >= 48rem) {
     .md\:top-\[-2rem\] {
       top: -2rem;
-    }
-    .md\:top-\[1rem\] {
-      top: 1rem;
     }
     .md\:top-\[3rem\] {
       top: 3rem;
@@ -929,9 +903,6 @@
     }
     .md\:pt-\[10rem\] {
       padding-top: 10rem;
-    }
-    .md\:pt-\[12rem\] {
-      padding-top: 12rem;
     }
     .md\:pt-page-lg {
       padding-top: var(--spacing-page-lg);
