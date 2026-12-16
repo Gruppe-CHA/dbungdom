@@ -6,6 +6,7 @@
     --font-sans: Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-blue-600: oklch(54.6% 0.245 262.881);
     --color-black: #000;
     --color-white: #ffffff;
     --spacing: 0.25rem;
@@ -724,6 +725,9 @@
   }
   .break-all {
     word-break: break-all;
+  }
+  .text-blue-600\/100 {
+    color: var(--color-blue-600);
   }
   .text-lightgrey {
     color: var(--color-lightgrey);
